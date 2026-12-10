@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#160248"
+    android:padding="32dp">
+
+    <!-- ==================== ELIPSES DE FUNDO (GLOW EFFECTS) ==================== -->
+
+    <!-- Elipse Branca Superior (Atrás do Título e Campos) -->
+
+    <!-- Elipse Azul Ciano (Atrás do Botão de Login) -->
+
+    <!-- ==================== CONTEÚDO DA TELA ==================== -->
+
+    <!-- Título Principal: Login -->
+
+    <View
+        android:id="@+id/ellipseWhiteTop"
+        android:layout_width="320dp"
+        android:layout_height="320dp"
+        android:background="@drawable/bg_ellipse_white"
+        app:layout_constraintBottom_toBottomOf="@id/etEmail"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.481"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tvTitle"
+        app:layout_constraintVertical_bias="0.558" />
+
+    <View
+        android:id="@+id/ellipseBlueLogin"
+        android:layout_width="260dp"
+        android:layout_height="220dp"
+        android:background="@drawable/bg_ellipse_blue"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.494"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ellipseWhiteTop"
+        app:layout_constraintVertical_bias="0.37" />
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="60dp"
+        android:fontFamily="sans-serif-light"
+        android:text="Login"
+        android:textColor="#FFFFFF"
+        android:textSize="46sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Label: Nome -->
+    <TextView
+        android:id="@+id/tvLabelNome"
+        android:layout_width="64dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="36dp"
+        android:text="Nome"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="@id/etNome"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle" />
+
+    <!-- Campo de Entrada: Nome -->
+    <EditText
+        android:id="@+id/etNome"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_marginTop="6dp"
+        android:background="@drawable/bg_pill_white"
+        android:hint=": ____________________________________"
+        android:inputType="textPersonName"
+        android:paddingHorizontal="24dp"
+        android:textColor="#000000"
+        android:textColorHint="#FFFDFD"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvLabelNome" />
+
+    <!-- Label: E-mail -->
+    <TextView
+        android:id="@+id/tvLabelEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="24dp"
+        android:text="E-mail"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="@id/etEmail"
+        app:layout_constraintTop_toBottomOf="@id/etNome" />
+
+    <!-- Campo de Entrada: E-mail -->
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_marginTop="6dp"
+        android:background="@drawable/bg_pill_wh"
+        android:hint=": ____________________________________"
+        android:inputType="textEmailAddress"
+        android:paddingHorizontal="24dp"
+        android:textColor="#000000"
+        android:textColorHint="#FDFCFC"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvLabelEmail" />
+
+    <!-- Botão de Login -->
+
+    <!-- Linha Divisória -->
+
+    <!-- Ícones Sociais (Google, Facebook, Apple) -->
+    <View
+        android:id="@+id/divider"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="#80FFFFFF"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="551dp" />
+
+    <LinearLayout
+        android:id="@+id/llSocial"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/divider">
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="195dp"
+        android:layout_height="65dp"
+        android:backgroundTint="#00BBFF"
+        android:fontFamily="@font/ramabhadra"
+        android:text="Login"
+        android:textColorLink="#FFFFFF"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="@+id/ellipseBlueLogin"
+        app:layout_constraintEnd_toEndOf="@+id/ellipseBlueLogin"
+        app:layout_constraintHorizontal_bias="0.507"
+        app:layout_constraintStart_toStartOf="@+id/ellipseBlueLogin"
+        app:layout_constraintTop_toTopOf="@+id/ellipseBlueLogin"
+        app:layout_constraintVertical_bias="0.4" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

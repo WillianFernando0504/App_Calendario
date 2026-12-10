@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "483741378263",
+    "project_id": "app-calendario-f9558",
+    "storage_bucket": "app-calendario-f9558.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:483741378263:android:cc4a9f812ef3b718083292",
+        "android_client_info": {
+          "package_name": "com.example.appcalendario2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "483741378263-6jsbjje8gap4k9oe51ms2ognsh5v5e09.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.appcalendario2",
+            "certificate_hash": "a15a5c536f3d24ab68efdd084e8b1274e3bda3ad"
+          }
+        },
+        {
+          "client_id": "483741378263-qg4ne0f6ssra3puc145t2eagf66qlsvp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjpxpxdrbjr0NGP0xb1WBVRer0GPIUt7M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "483741378263-qg4ne0f6ssra3puc145t2eagf66qlsvp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
